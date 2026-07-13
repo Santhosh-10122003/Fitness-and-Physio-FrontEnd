@@ -50,7 +50,7 @@ function DoctorDetail() {
             <div className="mt-6">
               <p className="text-sm font-semibold mb-2 flex items-center gap-2"><Clock className="h-4 w-4" /> Available</p>
               <div className="flex flex-wrap gap-2">
-                {therapist.availableDays.map((d) => (
+                {therapist.availableDays.map((d: string) => (
                   <span key={d} className="text-sm bg-primary/10 text-primary rounded-full px-3 py-1">{d}</span>
                 ))}
               </div>
