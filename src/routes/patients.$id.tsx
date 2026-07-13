@@ -59,7 +59,7 @@ function PatientDetail() {
               <p className="text-xs text-muted-foreground mt-1">{patient.progress}% toward recovery goal</p>
               <h3 className="font-semibold mt-6 mb-2">Prescribed exercises</h3>
               <ul className="space-y-1 text-sm">
-                {patient.exercises.map((e) => (<li key={e} className="flex gap-2"><span className="text-primary">•</span>{e}</li>))}
+                {patient.exercises.map((e: string) => (<li key={e} className="flex gap-2"><span className="text-primary">•</span>{e}</li>))}
               </ul>
             </div>
           </div>
@@ -67,7 +67,7 @@ function PatientDetail() {
           <div className="mt-8">
             <h3 className="font-semibold mb-3">Session history</h3>
             <div className="space-y-2">
-              {patient.sessions.map((s, i) => (
+              {patient.sessions.map((s: { date: string; note: string }, i: number) => (
                 <div key={i} className="rounded-xl border border-border p-3 text-sm flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4">
                   <span className="font-mono text-xs text-muted-foreground w-24">{s.date}</span>
                   <span>{s.note}</span>
