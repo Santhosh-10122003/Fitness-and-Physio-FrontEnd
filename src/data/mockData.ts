@@ -120,16 +120,12 @@ export const appointments: Appointment[] = Array.from({ length: 30 }, (_, i) => 
 }));
 
 export const testimonials = [
-  { id: 1, name: "Rachel Adams", role: "Marathon Runner", text: "After my ACL surgery, the team got me back on the road stronger than before. Truly life-changing care.", rating: 5, photo: photo("rachel") },
-  { id: 2, name: "David Thompson", role: "Software Engineer", text: "Chronic neck pain gone in six weeks. Their postural work is genuinely world-class.", rating: 5, photo: photo("david") },
-  { id: 3, name: "Sarah Lin", role: "New Mother", text: "The postnatal program helped me rebuild strength and confidence. Highly recommend Dr. Sofia.", rating: 5, photo: photo("sarahl") },
-  { id: 4, name: "Michael O'Brien", role: "Retired Teacher", text: "Post-stroke rehab that treated me as a person, not a case. I'm walking unaided again.", rating: 5, photo: photo("mike") },
-  { id: 5, name: "Anika Sharma", role: "Yoga Instructor", text: "Deep understanding of movement. My shoulder feels better than it has in years.", rating: 5, photo: photo("anika") },
-  { id: 6, name: "Tom Bradley", role: "Construction Worker", text: "Back pain was ending my career. Now I work pain-free every day.", rating: 5, photo: photo("tom") },
-  { id: 7, name: "Lena Kowalski", role: "Dancer", text: "They understand performers. Rehab was tailored, precise and effective.", rating: 5, photo: photo("lena") },
-  { id: 8, name: "Chris Nguyen", role: "Cyclist", text: "Knee therapy got me back on my bike in eight weeks. Fantastic team.", rating: 5, photo: photo("chrisn") },
-  { id: 9, name: "Fatima Al-Sayed", role: "Physiotherapy Patient", text: "Warm, professional, and effective. My whole family comes here now.", rating: 5, photo: photo("fatima") },
-  { id: 10, name: "Peter Novak", role: "Golfer", text: "Dry needling changed everything for my back. Playing my best golf in a decade.", rating: 5, photo: photo("peter") },
+  { id: 1, name: "Rooban", role: "Member · 2 years", text: "Deva always ensures to bring great output from his clients and gives great motivation and proper feasible diets according to personal lifestyle. He always makes sure workout posture to avoid any injuries. Reliable and punctual — always set up ready to start training ahead of time, with an exercise routine planned.", rating: 5, photo: photo("rooban") },
+  { id: 2, name: "Chethu Sarathi K G", role: "Local Guide · 1 year", text: "I've been training with Mr. Devaraj for the past 4 months. He understood my goals and provided custom-made workout schedules that suit my needs. Great knowledge of fitness and diet habits — I noticed visible results quickly.", rating: 5, photo: photo("chethu") },
+  { id: 3, name: "Anurada Sridharan", role: "Member · 2 years", text: "Mr. Deva is an excellent fitness trainer. His effort for making me fit is awesome. He put together a personalized and comprehensive workout plan for my unique goals AND helped me stay motivated and accountable. He also shares a nutrition diet plan for good health.", rating: 5, photo: photo("anurada") },
+  { id: 4, name: "Karthik", role: "Member", text: "I'm Karthik and I'm sharing my experience here — Devraj is a fantastic trainer who tailors workouts to individual needs. Genuinely invested in every client's progress.", rating: 5, photo: photo("karthik") },
+  { id: 5, name: "Priya R.", role: "Recovery Client", text: "Came in for post-injury physio recovery and left with better posture and daily strength routines. Care that feels personal.", rating: 5, photo: photo("priyar") },
+  { id: 6, name: "Vignesh M.", role: "Muscle Building", text: "Structured plan, measurable gains, and a coach who actually watches your form. Best decision I made this year.", rating: 5, photo: photo("vignesh") },
 ];
 
 export const faqs = [

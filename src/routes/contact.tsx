@@ -10,10 +10,10 @@ import { toast } from "sonner";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact MoveWell" },
-      { name: "description", content: "Visit our Boston clinic, call, email or book an emergency consultation." },
-      { property: "og:title", content: "Contact MoveWell" },
-      { property: "og:description", content: "Visit our Boston clinic, call, email or book an emergency consultation." },
+      { title: "Contact Carve Fitness" },
+      { name: "description", content: "Visit our Annur centre, call, email or book a recovery consultation." },
+      { property: "og:title", content: "Contact Carve Fitness" },
+      { property: "og:description", content: "Visit our Annur centre, call, email or book a recovery consultation." },
     ],
   }),
   component: ContactPage,
@@ -22,11 +22,11 @@ export const Route = createFileRoute("/contact")({
 function ContactPage() {
   const [f, setF] = useState({ name: "", email: "", message: "" });
   const items = [
-    { icon: MapPin, label: "Address", value: "124 Elm Street, Suite 400, Boston, MA 02116" },
-    { icon: Phone, label: "Phone", value: "+1 (617) 555-0142" },
-    { icon: Mail, label: "Email", value: "care@movewell.clinic" },
-    { icon: Clock, label: "Hours", value: "Mon–Sat 8am – 8pm · Sun closed" },
-    { icon: AlertCircle, label: "Emergency", value: "+1 (617) 555-0911 (24/7)" },
+    { icon: MapPin, label: "Address", value: "5th building, 2AB, Angappa Muthaliyar Colony, Thennampalayam Road, Annur, Tamil Nadu 641653" },
+    { icon: Phone, label: "Phone", value: "099523 79958" },
+    { icon: Mail, label: "Email", value: "care@carvefitness.in" },
+    { icon: Clock, label: "Hours", value: "Opens daily 5:00 pm · Near Sree Vinayaga Cinemas road cut" },
+    { icon: AlertCircle, label: "Recovery hotline", value: "099523 79958 (call to confirm)" },
   ];
   return (
     <section className="py-16">
@@ -38,7 +38,7 @@ function ContactPage() {
         <div className="grid gap-8 lg:grid-cols-2">
           <div className="space-y-4">
             <div className="rounded-2xl overflow-hidden border border-border aspect-video">
-              <iframe title="Clinic location" className="w-full h-full" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-71.075%2C42.348%2C-71.065%2C42.354&layer=mapnik" />
+              <iframe title="Centre location" className="w-full h-full" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=77.100%2C11.230%2C77.115%2C11.242&layer=mapnik&marker=11.2360%2C77.1075" />
             </div>
             <div className="rounded-2xl border border-border bg-card p-6 space-y-4">
               {items.map((it) => (

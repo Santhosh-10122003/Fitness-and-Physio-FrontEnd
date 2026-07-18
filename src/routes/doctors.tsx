@@ -4,10 +4,10 @@ import { Therapists } from "@/components/home/Therapists";
 export const Route = createFileRoute("/doctors")({
   head: () => ({
     meta: [
-      { title: "Our Therapists — MoveWell" },
-      { name: "description", content: "Meet the specialist physiotherapists who lead patient care at MoveWell." },
-      { property: "og:title", content: "Our Therapists — MoveWell" },
-      { property: "og:description", content: "Meet the specialist physiotherapists who lead patient care at MoveWell." },
+      { title: "Our Therapists — Carve Fitness" },
+      { name: "description", content: "Meet the specialist physiotherapists who lead patient care at Carve Fitness." },
+      { property: "og:title", content: "Our Therapists — Carve Fitness" },
+      { property: "og:description", content: "Meet the specialist physiotherapists who lead patient care at Carve Fitness." },
     ],
   }),
   component: DoctorsPage,

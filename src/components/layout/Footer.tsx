@@ -11,10 +11,10 @@ export function Footer() {
               <div className="grid h-9 w-9 place-items-center rounded-xl bg-primary text-primary-foreground">
                 <HeartPulse className="h-5 w-5" />
               </div>
-              MoveWell
+              Carve Fitness
             </div>
             <p className="mt-3 text-sm text-muted-foreground">
-              Modern, evidence-based physiotherapy for every stage of recovery.
+              Personalised training and physio recovery in Annur — posture-first coaching, custom diets, and progress you can see.
             </p>
             <div className="mt-4 flex gap-3 text-muted-foreground">
               <a href="#" aria-label="Facebook"><Facebook className="h-5 w-5 hover:text-primary" /></a>
@@ -46,15 +46,15 @@ export function Footer() {
           <div>
             <h4 className="font-semibold mb-3">Contact</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li className="flex gap-2"><MapPin className="h-4 w-4 shrink-0 mt-0.5" /> 124 Elm Street, Suite 400<br/>Boston, MA 02116</li>
-              <li className="flex gap-2"><Phone className="h-4 w-4 shrink-0 mt-0.5" /> +1 (617) 555-0142</li>
-              <li className="flex gap-2"><Mail className="h-4 w-4 shrink-0 mt-0.5" /> care@movewell.clinic</li>
+              <li className="flex gap-2"><MapPin className="h-4 w-4 shrink-0 mt-0.5" /> 5th building, 2AB, Angappa Muthaliyar Colony,<br/>Thennampalayam Road, Annur, TN 641653</li>
+              <li className="flex gap-2"><Phone className="h-4 w-4 shrink-0 mt-0.5" /> 099523 79958</li>
+              <li className="flex gap-2"><Mail className="h-4 w-4 shrink-0 mt-0.5" /> care@carvefitness.in</li>
             </ul>
           </div>
         </div>
 
         <div className="mt-10 border-t border-border pt-6 text-xs text-muted-foreground flex flex-col sm:flex-row justify-between gap-2">
-          <p>© {new Date().getFullYear()} MoveWell Physiotherapy. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Carve Fitness & Physio Recovery Centre. All rights reserved.</p>
           <p>Made with care for people in motion.</p>
         </div>
       </div>

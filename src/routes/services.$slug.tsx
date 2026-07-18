@@ -11,7 +11,7 @@ export const Route = createFileRoute("/services/$slug")({
   },
   head: ({ loaderData }) => ({
     meta: [
-      { title: loaderData ? `${loaderData.service.title} — MoveWell` : "Service — MoveWell" },
+      { title: loaderData ? `${loaderData.service.title} — Carve Fitness` : "Service — Carve Fitness" },
       { name: "description", content: loaderData?.service.short ?? "Physiotherapy service." },
     ],
   }),
