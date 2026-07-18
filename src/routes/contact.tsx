@@ -11,9 +11,9 @@ export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Contact Carve Fitness" },
-      { name: "description", content: "Visit our Boston clinic, call, email or book an emergency consultation." },
+      { name: "description", content: "Visit our Annur centre, call, email or book a recovery consultation." },
       { property: "og:title", content: "Contact Carve Fitness" },
-      { property: "og:description", content: "Visit our Boston clinic, call, email or book an emergency consultation." },
+      { property: "og:description", content: "Visit our Annur centre, call, email or book a recovery consultation." },
     ],
   }),
   component: ContactPage,
@@ -22,11 +22,11 @@ export const Route = createFileRoute("/contact")({
 function ContactPage() {
   const [f, setF] = useState({ name: "", email: "", message: "" });
   const items = [
-    { icon: MapPin, label: "Address", value: "124 Elm Street, Suite 400, Boston, MA 02116" },
-    { icon: Phone, label: "Phone", value: "+1 (617) 555-0142" },
-    { icon: Mail, label: "Email", value: "care@movewell.clinic" },
-    { icon: Clock, label: "Hours", value: "Mon–Sat 8am – 8pm · Sun closed" },
-    { icon: AlertCircle, label: "Emergency", value: "+1 (617) 555-0911 (24/7)" },
+    { icon: MapPin, label: "Address", value: "5th building, 2AB, Angappa Muthaliyar Colony, Thennampalayam Road, Annur, Tamil Nadu 641653" },
+    { icon: Phone, label: "Phone", value: "099523 79958" },
+    { icon: Mail, label: "Email", value: "care@carvefitness.in" },
+    { icon: Clock, label: "Hours", value: "Opens daily 5:00 pm · Near Sree Vinayaga Cinemas road cut" },
+    { icon: AlertCircle, label: "Recovery hotline", value: "099523 79958 (call to confirm)" },
   ];
   return (
     <section className="py-16">
