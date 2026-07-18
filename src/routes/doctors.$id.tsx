@@ -11,7 +11,7 @@ export const Route = createFileRoute("/doctors/$id")({
   },
   head: ({ loaderData }) => ({
     meta: [
-      { title: loaderData ? `${loaderData.therapist.name} — MoveWell` : "Therapist — MoveWell" },
+      { title: loaderData ? `${loaderData.therapist.name} — Carve Fitness` : "Therapist — Carve Fitness" },
       { name: "description", content: loaderData?.therapist.bio ?? "Therapist profile." },
     ],
   }),
