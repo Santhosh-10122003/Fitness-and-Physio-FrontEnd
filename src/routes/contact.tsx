@@ -38,7 +38,7 @@ function ContactPage() {
         <div className="grid gap-8 lg:grid-cols-2">
           <div className="space-y-4">
             <div className="rounded-2xl overflow-hidden border border-border aspect-video">
-              <iframe title="Clinic location" className="w-full h-full" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-71.075%2C42.348%2C-71.065%2C42.354&layer=mapnik" />
+              <iframe title="Centre location" className="w-full h-full" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=77.100%2C11.230%2C77.115%2C11.242&layer=mapnik&marker=11.2360%2C77.1075" />
             </div>
             <div className="rounded-2xl border border-border bg-card p-6 space-y-4">
               {items.map((it) => (
