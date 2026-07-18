@@ -10,9 +10,9 @@ import { toast } from "sonner";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact MoveWell" },
+      { title: "Contact Carve Fitness" },
       { name: "description", content: "Visit our Boston clinic, call, email or book an emergency consultation." },
-      { property: "og:title", content: "Contact MoveWell" },
+      { property: "og:title", content: "Contact Carve Fitness" },
       { property: "og:description", content: "Visit our Boston clinic, call, email or book an emergency consultation." },
     ],
   }),

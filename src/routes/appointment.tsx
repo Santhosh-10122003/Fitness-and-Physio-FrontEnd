@@ -15,9 +15,9 @@ import { toast } from "sonner";
 export const Route = createFileRoute("/appointment")({
   head: () => ({
     meta: [
-      { title: "Book an Appointment — MoveWell" },
+      { title: "Book an Appointment — Carve Fitness" },
       { name: "description", content: "Book your physiotherapy session with a specialist therapist in minutes." },
-      { property: "og:title", content: "Book an Appointment — MoveWell" },
+      { property: "og:title", content: "Book an Appointment — Carve Fitness" },
       { property: "og:description", content: "Book your physiotherapy session with a specialist therapist in minutes." },
     ],
   }),

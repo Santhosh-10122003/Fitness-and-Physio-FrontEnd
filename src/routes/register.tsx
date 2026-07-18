@@ -6,7 +6,7 @@ import { toast } from "sonner";
 import { HeartPulse } from "lucide-react";
 
 export const Route = createFileRoute("/register")({
-  head: () => ({ meta: [{ title: "Register — MoveWell" }, { name: "robots", content: "noindex" }] }),
+  head: () => ({ meta: [{ title: "Register — Carve Fitness" }, { name: "robots", content: "noindex" }] }),
   component: RegisterPage,
 });
 

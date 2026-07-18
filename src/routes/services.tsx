@@ -5,9 +5,9 @@ import { CTASection } from "@/components/home/CTASection";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Physiotherapy Services — MoveWell" },
+      { title: "Physiotherapy Services — Carve Fitness" },
       { name: "description", content: "Twelve specialised physiotherapy services from sports injury rehab to pediatric care." },
-      { property: "og:title", content: "Physiotherapy Services — MoveWell" },
+      { property: "og:title", content: "Physiotherapy Services — Carve Fitness" },
       { property: "og:description", content: "Twelve specialised physiotherapy services from sports injury rehab to pediatric care." },
     ],
   }),

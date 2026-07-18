@@ -80,10 +80,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "MoveWell — Modern Physiotherapy Clinic" },
+      { title: "Carve Fitness — Modern Physiotherapy Clinic" },
       { name: "description", content: "Evidence-based physiotherapy for sports, spine, post-surgery and neuro rehab. Book expert therapists in minutes." },
-      { name: "author", content: "MoveWell Clinic" },
-      { property: "og:title", content: "MoveWell — Modern Physiotherapy Clinic" },
+      { name: "author", content: "Carve Fitness Clinic" },
+      { property: "og:title", content: "Carve Fitness — Modern Physiotherapy Clinic" },
       { property: "og:description", content: "Evidence-based physiotherapy for sports, spine, post-surgery and neuro rehab." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
