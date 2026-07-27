@@ -6,13 +6,14 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { toast } from "sonner";
+import { contactUs } from "@/lib/auth";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact Carve Fitness" },
+      { title: "Contact Carve fitness & Physio" },
       { name: "description", content: "Visit our Annur centre, call, email or book a recovery consultation." },
-      { property: "og:title", content: "Contact Carve Fitness" },
+      { property: "og:title", content: "Contact Carve fitness & Physio" },
       { property: "og:description", content: "Visit our Annur centre, call, email or book a recovery consultation." },
     ],
   }),
@@ -28,6 +29,31 @@ function ContactPage() {
     { icon: Clock, label: "Hours", value: "Opens daily 5:00 pm · Near Sree Vinayaga Cinemas road cut" },
     { icon: AlertCircle, label: "Recovery hotline", value: "099523 79958 (call to confirm)" },
   ];
+
+  const submit = async (e: React.FormEvent<HTMLFormElement>) => {
+  e.preventDefault();
+
+  try {
+    console.log("HIIIII");
+
+    await contactUs({
+      name: f.name,
+      email: f.email,
+      message: f.message,
+    });
+
+    toast.success("Message sent successfully");
+
+    setF({
+      name: "",
+      email: "",
+      message: "",
+    });
+  } catch (error) {
+    console.error(error);
+    toast.error("Unable to send message");
+  }
+};
   return (
     <section className="py-16">
       <div className="mx-auto max-w-6xl px-4">
@@ -50,7 +76,11 @@ function ContactPage() {
             </div>
           </div>
 
-          <form onSubmit={(e) => { e.preventDefault(); toast.success("Message sent — we'll be in touch."); setF({ name:"", email:"", message:"" }); }} className="rounded-2xl border border-border bg-card p-6 space-y-4" style={{ boxShadow: "var(--shadow-card)" }}>
+              <form
+                onSubmit={submit}
+                className="rounded-2xl border border-border bg-card p-6 space-y-4"
+                style={{ boxShadow: "var(--shadow-card)" }}
+              >
             <div><Label>Name</Label><Input className="mt-1" value={f.name} onChange={(e) => setF({ ...f, name: e.target.value })} required /></div>
             <div><Label>Email</Label><Input className="mt-1" type="email" value={f.email} onChange={(e) => setF({ ...f, email: e.target.value })} required /></div>
             <div><Label>Message</Label><Textarea className="mt-1" rows={6} value={f.message} onChange={(e) => setF({ ...f, message: e.target.value })} required /></div>

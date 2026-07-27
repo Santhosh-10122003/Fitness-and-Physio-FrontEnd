@@ -11,7 +11,7 @@ export const Route = createFileRoute("/doctors/$id")({
   },
   head: ({ loaderData }) => ({
     meta: [
-      { title: loaderData ? `${loaderData.therapist.name} — Carve Fitness` : "Therapist — Carve Fitness" },
+      { title: loaderData ? `${loaderData.therapist.firstName} — Carve fitness & Physio` : "Therapist — Carve fitness & Physio" },
       { name: "description", content: loaderData?.therapist.bio ?? "Therapist profile." },
     ],
   }),
@@ -37,9 +37,9 @@ function DoctorDetail() {
           <ArrowLeft className="h-4 w-4" /> All therapists
         </Link>
         <div className="grid gap-8 md:grid-cols-[300px_1fr]">
-          <img src={therapist.photo} alt={therapist.name} className="w-full rounded-3xl aspect-square object-cover" />
+          <img src={""} alt={therapist.firstName} className="w-full rounded-3xl aspect-square object-cover" />
           <div>
-            <h1 className="text-3xl sm:text-4xl font-bold tracking-tight">{therapist.name}</h1>
+            <h1 className="text-3xl sm:text-4xl font-bold tracking-tight">{therapist.firstName}</h1>
             <p className="text-muted-foreground mt-1">{therapist.qualification}</p>
             <div className="mt-4 flex flex-wrap items-center gap-4 text-sm">
               <span className="flex items-center gap-1"><Star className="h-4 w-4 fill-primary text-primary" /> {therapist.rating} rating</span>
@@ -49,13 +49,13 @@ function DoctorDetail() {
             <p className="mt-6">{therapist.bio}</p>
             <div className="mt-6">
               <p className="text-sm font-semibold mb-2 flex items-center gap-2"><Clock className="h-4 w-4" /> Available</p>
-              <div className="flex flex-wrap gap-2">
+              {/* <div className="flex flex-wrap gap-2">
                 {therapist.availableDays.map((d: string) => (
                   <span key={d} className="text-sm bg-primary/10 text-primary rounded-full px-3 py-1">{d}</span>
                 ))}
-              </div>
+              </div> */}
             </div>
-            <div className="mt-8"><Link to="/appointment"><Button size="lg">Book with {therapist.name.split(" ")[1]}</Button></Link></div>
+            <div className="mt-8"><Link to="/appointment"><Button size="lg">Book with {therapist.firstName.split(" ")[1]}</Button></Link></div>
           </div>
         </div>
       </div>

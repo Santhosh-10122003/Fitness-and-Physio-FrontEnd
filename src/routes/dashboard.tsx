@@ -10,7 +10,7 @@ import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, LineChart, L
 export const Route = createFileRoute("/dashboard")({
   head: () => ({
     meta: [
-      { title: "Clinic Dashboard — Carve Fitness" },
+      { title: "Clinic Dashboard — Carve fitness & Physio" },
       { name: "description", content: "Overview of patients, appointments, therapists and revenue." },
       { name: "robots", content: "noindex" },
     ],

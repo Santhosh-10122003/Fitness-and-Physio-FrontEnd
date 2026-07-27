@@ -32,25 +32,25 @@ export const services: Service[] = [
 
 export type Therapist = {
   id: string;
-  name: string;
+  firstName: string;
   qualification: string;
   specialization: string;
   experience: number;
   rating: number;
-  availableDays: string[];
-  photo: string;
+  // availableDays: string[];
+  // photo: string;
   bio: string;
 };
 
 const photo = (seed: string) => `https://i.pravatar.cc/400?u=${seed}`;
 
 export const therapists: Therapist[] = [
-  { id: "t1", name: "Dr. Ayesha Rahman", qualification: "DPT, MSc Sports Physio", specialization: "Sports Injury", experience: 12, rating: 4.9, availableDays: ["Mon","Tue","Thu","Fri"], photo: photo("ayesha"), bio: "Former national team physio with a decade of pitch-side experience." },
-  { id: "t2", name: "Dr. Marcus Chen", qualification: "DPT, OMT Cert.", specialization: "Spine & Manual Therapy", experience: 15, rating: 4.8, availableDays: ["Mon","Wed","Fri","Sat"], photo: photo("marcus"), bio: "Manual therapy specialist focused on complex spinal conditions." },
-  { id: "t3", name: "Dr. Priya Nair", qualification: "MPT Neurology", specialization: "Stroke & Neuro Rehab", experience: 10, rating: 4.9, availableDays: ["Tue","Wed","Thu"], photo: photo("priya"), bio: "Neuro-rehab lead with published research in stroke recovery." },
-  { id: "t4", name: "Dr. James O'Connor", qualification: "DPT, CSCS", specialization: "Post-Surgery Recovery", experience: 8, rating: 4.7, availableDays: ["Mon","Tue","Wed","Fri"], photo: photo("james"), bio: "Orthopedic post-op rehab and strength reconditioning." },
-  { id: "t5", name: "Dr. Sofia Martinez", qualification: "MPT Women's Health", specialization: "Pelvic & Postnatal", experience: 9, rating: 4.9, availableDays: ["Wed","Thu","Fri","Sat"], photo: photo("sofia"), bio: "Compassionate women's health physio and mother of two." },
-  { id: "t6", name: "Dr. Ravi Kapoor", qualification: "MPT Pediatrics", specialization: "Pediatric Physio", experience: 11, rating: 4.8, availableDays: ["Mon","Tue","Thu","Sat"], photo: photo("ravi"), bio: "Gentle, playful approach to pediatric developmental care." },
+  { id: "t1", firstName: "Dr. Ayesha Rahman", qualification: "DPT, MSc Sports Physio", specialization: "Sports Injury", experience: 12, rating: 4.9, bio: "Former national team physio with a decade of pitch-side experience." },
+  { id: "t2", firstName: "Dr. Marcus Chen", qualification: "DPT, OMT Cert.", specialization: "Spine & Manual Therapy", experience: 15, rating: 4.8,  bio: "Manual therapy specialist focused on complex spinal conditions." },
+  { id: "t3", firstName: "Dr. Priya Nair", qualification: "MPT Neurology", specialization: "Stroke & Neuro Rehab", experience: 10, rating: 4.9,  bio: "Neuro-rehab lead with published research in stroke recovery." },
+  { id: "t4", firstName: "Dr. James O'Connor", qualification: "DPT, CSCS", specialization: "Post-Surgery Recovery", experience: 8, rating: 4.7,  bio: "Orthopedic post-op rehab and strength reconditioning." },
+  { id: "t5", firstName: "Dr. Sofia Martinez", qualification: "MPT Women's Health", specialization: "Pelvic & Postnatal", experience: 9, rating: 4.9,  bio: "Compassionate women's health physio and mother of two." },
+  { id: "t6", firstName: "Dr. Ravi Kapoor", qualification: "MPT Pediatrics", specialization: "Pediatric Physio", experience: 11, rating: 4.8, bio: "Gentle, playful approach to pediatric developmental care." },
 ];
 
 export type Patient = {

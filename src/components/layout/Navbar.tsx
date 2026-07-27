@@ -23,7 +23,7 @@ export function Navbar() {
           <div className="grid h-9 w-9 place-items-center rounded-xl bg-primary text-primary-foreground">
             <HeartPulse className="h-5 w-5" />
           </div>
-          <span>Carve Fitness</span>
+          <span>Carve fitness & Physio</span>
         </Link>
 
         <nav className="hidden items-center gap-1 md:flex">

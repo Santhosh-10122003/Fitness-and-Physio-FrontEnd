@@ -11,7 +11,7 @@ export function Footer() {
               <div className="grid h-9 w-9 place-items-center rounded-xl bg-primary text-primary-foreground">
                 <HeartPulse className="h-5 w-5" />
               </div>
-              Carve Fitness
+              Carve fitness & Physio
             </div>
             <p className="mt-3 text-sm text-muted-foreground">
               Personalised training and physio recovery in Annur — posture-first coaching, custom diets, and progress you can see.
@@ -54,7 +54,7 @@ export function Footer() {
         </div>
 
         <div className="mt-10 border-t border-border pt-6 text-xs text-muted-foreground flex flex-col sm:flex-row justify-between gap-2">
-          <p>© {new Date().getFullYear()} Carve Fitness & Physio Recovery Centre. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Carve fitness & Physio & Physio Recovery Centre. All rights reserved.</p>
           <p>Made with care for people in motion.</p>
         </div>
       </div>

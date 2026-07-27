@@ -80,10 +80,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Carve Fitness & Physio Recovery Centre — Annur" },
+      { title: "Carve fitness & Physio & Physio Recovery Centre — Annur" },
       { name: "description", content: "Personalised strength training, posture-first coaching and physio recovery in Annur, Tamil Nadu. Rated 4.9 by members." },
-      { name: "author", content: "Carve Fitness & Physio Recovery Centre" },
-      { property: "og:title", content: "Carve Fitness & Physio Recovery Centre — Annur" },
+      { name: "author", content: "Carve fitness & Physio & Physio Recovery Centre" },
+      { property: "og:title", content: "Carve fitness & Physio & Physio Recovery Centre — Annur" },
       { property: "og:description", content: "Personalised training, custom diets and physio recovery in Annur. Rated 4.9 by our members." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

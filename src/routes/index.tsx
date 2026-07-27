@@ -22,7 +22,7 @@ function Index() {
       <WhyChooseUs />
       <ServicesGrid limit={6} />
       <Therapists limit={6} />
-      <Testimonials />
+      {/* <Testimonials /> */}
       <FAQ />
       <CTASection />
     </>
